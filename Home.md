@@ -1,0 +1,2 @@
+# First upload
+Hey everyone, this is the first edition of my tool.  It parses through up to 6 sites to get emails, IP addresses, and leaks.  It leaves each tab open to make it easy to get a screenshot of what you want, and asks how you want to save the emails, IP addresses, and leaks.  Feel free to comment on any changes that you would like on the program, and I will see if I can get  them in time for the next commit!
